@@ -1,0 +1,22 @@
+[
+    {
+        "nombre": "Servidor Local",
+        "ip": "127.0.0.1",
+        "tipo": "servidor"
+    },
+    {
+        "nombre": "Google DNS",
+        "ip": "8.8.8.8",
+        "tipo": "servidor"
+    },
+    {
+        "nombre": "Cloudflare DNS",
+        "ip": "1.1.1.1",
+        "tipo": "router"
+    },
+    {
+        "nombre": "Google",
+        "ip": "google.com",
+        "tipo": "sucursal"
+    }
+]
